@@ -1,0 +1,8 @@
+Framework,Model,Parameters,Accuracy,F1 Score,MCC
+PyTorch,ResNet-50,23.51M,88.0%,0.86,0.74
+PyTorch,CaiT-S24,46.53M,90.0%,0.89,0.79
+PyTorch,ViT-Base,85.80M,89.0%,0.87,0.76
+PyTorch,Swin-Base,86.74M,92.0%,0.91,0.83
+TensorFlow,ResNet-50,23.59M,88.0%,0.86,0.74
+TensorFlow,ViT-Base (Custom),0.23M*,89.0%,0.87,0.76
+TensorFlow,Swin-Base (Custom),0.43M*,92.0%,0.91,0.83
